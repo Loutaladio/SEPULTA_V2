@@ -1,0 +1,28 @@
+# SEPULTA V2 Backend - Django Ninja + PostGIS Requirements
+# Python 3.12+
+
+Django>=4.2,<5.0
+djangorestframework>=3.14,<4.0
+django-ninja>=0.19.0,<0.20.0
+django-ninja-extra>=0.9.0,<1.0.0
+psycopg2-binary>=2.9,<3.0
+# PostGIS support is enabled via Django GIS database engine
+# (requires PostGIS installed in PostgreSQL)
+python-jose[cryptography]>=3.3,<4.0  # For JWT
+passlib[bcrypt]>=1.7,<2.0  # For password hashing
+python-dotenv>=1.0,<2.0  # Environment variables
+django-environ>=0.11,<0.12  # Environment configuration
+markdownify>=0.11,<0.12  # For converting HTML to markdown if needed
+reportlab>=4.0,<5.0  # PDF generation
+# weasyprint>=6.0,<7.0  # HTML to PDF conversion (for invoices, certificates) - requires system dependencies
+# Temporarily disabled for Windows compatibility; install manually if needed
+Pillow>=10.0,<11.0  # Image processing
+openpyxl>=3.1,<4.0  # Excel file handling
+pandas>=2.0,<3.0  # Data analysis for reports
+django-filter>=23.0,<24.0  # Filtering for API endpoints
+djangorestframework-simplejwt>=5.0,<6.0  # JWT authentication
+drf-spectacular>=0.26,<0.27  # OpenAPI/Swagger documentation
+celery>=5.3,<6.0  # Async tasks (for emails, reports)
+redis>=4.0,<5.0  # Broker for Celery
+django-celery-beat>=2.5,<2.6  # Periodic tasks with Celery
+django-cors-headers>=4.0,<5.0  # CORS headers

@@ -1,0 +1,21 @@
+# SEPULTA V2 Frontend - Flet Requirements
+# Python 3.12+ with Flet for cross-platform UI (Web/Desktop/Mobile)
+
+flet>=0.20.0,<0.21.0
+# Optional: For WebSocket support in Flet
+websocket-client>=1.0,<2.0
+# For enhanced PDF generation in reports
+reportlab>=4.0,<5.0
+# For Excel/CSV export functionality
+openpyxl>=3.1,<4.0
+pandas>=2.0,<3.0
+# For image processing (if needed for profile pictures, etc.)
+Pillow>=10.0,<11.0
+# For secure API communication
+requests>=2.31.0,<3.0
+# For environment variable management
+python-dotenv>=1.0,<2.0
+# For data validation (if doing client-side validation)
+pydantic>=2.0,<3.0
+# For logging and monitoring
+loguru>=0.7,<1.0
